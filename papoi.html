@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tipos de Rosas</title>
+    <style>
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            background: #ffeef6; /* Rosa pastel */
+            margin: 0;
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff7eb8; /* Rosa vibrante cute */
+        }
+
+        .caja {
+            background: #ffffff;
+            padding: 25px;
+            margin: 20px auto;
+            width: 90%;
+            max-width: 500px; /* Responsivo */
+            border-radius: 20px;
+            border: 3px solid #ffd3e8; /* Borde pastel */
+            box-shadow: 0 4px 10px rgba(255, 182, 193, 0.4); /* Sombra rosada */
+            display: none;
+        }
+
+        button {
+            background: #ffb6d9; /* Rosa pastel */
+            border: none;
+            padding: 14px 30px;
+            border-radius: 25px;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            box-shadow: 0 3px 6px rgba(255, 182, 193, 0.5);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ff9fcf;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <h1> Tipos de Rosas </h1>
+
+    <button onclick="mostrarCaja()">Mostrar información</button>
+
+    <div class="caja" id="info">
+        <h2>Tipos de Rosas</h2>
+        <p><strong>Rosa Damascena:</strong> famosa por su aroma, usada para perfumes.</p>
+        <p><strong>Rosa Gallica:</strong> una de las más antiguas, de pétalos rojos intensos.</p>
+        <p><strong>Rosa Alba:</strong> de color blanco o rosado, muy resistente al frío.</p>
+        <p><strong>Rosa Té Híbrida:</strong> la más común en floristerías, con flores grandes.</p>
+        <p><strong>Rosa Miniatura:</strong> pequeñas y perfectas para macetas.</p>
+    </div>
+
+    <script>
+        function mostrarCaja() {
+            document.getElementById("info").style.display = "block";
+        }
+    </script>
+</body>
+</html>
